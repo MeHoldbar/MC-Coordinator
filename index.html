@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>World notebook</title>
+<title>Coordinator</title>
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAADYUlEQVR4Xu3dsatOcRjAcVdmpcjmjoqB3c6s/As2JsliZJKJzahkUGYmi/lG0TW+NlHKP8B/oJ5ybuf4fj7z733fe859vz3L03n3jg1duXD69/AlcGTef/6xN/mw45PD8L8RAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIG1vutvz8vmj9A3jaO0OD0YfeO/hi9F5E4A0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANJOLH319z88W/ojFvXg0s1F3//V1duLvv/Sbrx9svRHLMoEIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmAtMV3gbZuust0+e7H0SVfP3tqdH5tprtMa9sdMgFIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBtdbtA33e/Rv+QM/snR+e3bv/T10UvYXfx3KLvvzYmAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApK1uF2htuz3T3wh7dWzbv/lVYwKQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBEDa6naBljbd7Vmb2nN7lmYCkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRA2uZ3gba+21Nz68350SXf3T8YnZ8yAUgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIG11u0Bb3+15d+ft7Av1+Oro/PWzp0bnp15/+zl6yfh6V8YEIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmAtMV3gba+2zN9jg3bYgKQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBEDa4rtAa7O23Z7xc3WGzxGaGv89G2cCkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRA2uZ3gda228PfPb32ZXSLdoej42MmAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApG1+F2i6W7L13aG1Pbdnev/XxgQgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYC0ze8CTW19d4V/ywQgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYC08S7Q7vAgfcP4v5gApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQtje9+isXTv+evgaOyvvPP0bfaROANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDS/gAcd00czgn/mwAAAABJRU5ErkJggg==">
 <meta name="claude:search" content="A Minecraft notebook for notes and coordinates. Each world is a sheet tab along the bottom, like a spreadsheet, with Notes and Coordinates tabs, and more of either can be added, renamed and reordered. Notes look like map paper; coordinates get a name, dimension and an icon picked from a searchable list of every item and mob. Right-click a coordinate to copy, edit or delete it.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=VT323&display=swap">
 <style>
@@ -47,7 +48,7 @@ main{flex:1;min-height:0;display:flex;flex-direction:column;width:100%;max-width
 .scr{flex:1;overflow:auto;min-height:0;box-shadow:inset 2px 2px var(--slo),inset -2px -2px #fff;background:#8b8b8b;padding:12px}
 .empty{text-align:center;padding:40px 16px;color:#fff;text-shadow:2px 2px #0007;font-size:22px}.empty .ic{--s:64px}
 </style>
-<header><h1 id="wname">World notebook</h1><span id="st" role="status"></span></header>
+<header><h1 id="wname"></h1><span id="st" role="status"></span></header>
 <main>
 <div class="tabs rail"><div class="rl" id="tabs" role="tablist"></div><button class="all" data-v="t" title="Show all pages" hidden></button><button id="tadd" aria-label="Add page" title="Add a notes or coordinates page">+</button></div>
 <section id="panel" role="tabpanel"></section>
