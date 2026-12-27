@@ -73,12 +73,18 @@ main{flex:1;min-height:0;display:flex;flex-direction:column;width:100%;max-width
 .note.drag{z-index:5;opacity:.95;pointer-events:none;filter:drop-shadow(8px 10px 0 #0006)}.note.over{outline:4px solid #80ff20;outline-offset:2px}.dragging,.dragging *{cursor:grabbing!important;user-select:none;-webkit-user-select:none}
 /* coordinates */
 .co{display:grid;gap:8px;grid-template-columns:repeat(3,minmax(0,1fr))}#list{container-type:inline-size}
-.row{display:grid;grid-template-columns:56px minmax(0,1fr);gap:8px 12px;align-items:center;background:var(--gui);box-shadow:inset 2px 2px #fff,inset -2px -2px #555;padding:10px;cursor:context-menu;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.row{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:8px 12px;align-items:center;background:var(--gui);box-shadow:inset 2px 2px #fff,inset -2px -2px #555;padding:10px;cursor:context-menu;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 .row:hover,.row.on{background:#d9d9ea}.row .slot{width:56px;height:56px}.row .ic{--s:40px}.row b{display:block;font-size:24px;line-height:1.05;overflow-wrap:anywhere}
 .row small{font-size:18px;display:flex;align-items:center;gap:6px;color:#3f3f3f}.row small .ic{--s:16px}
-.xyz{display:flex;gap:6px;grid-column:1/3}.xyz span{background:#000;color:#fff;padding:5px 9px;font-size:22px;flex:1;white-space:nowrap}.xyz em{font-style:normal;margin-right:6px}
+.row{align-content:start}.row .nb{width:44px;height:44px;align-self:start}.row .nb .ic{--s:32px}
+#nv{background:none;border:0;box-shadow:none;padding:12px;width:min(620px,calc(100vw - 24px));overflow:visible}
+#nv>div{position:relative;color:var(--pink);border:28px solid;border-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAACKUlEQVR4Xu2by1EDMQyGnR2qoQFO1MOFBqiABrhQDycaoB0Y7UQerWJ5pSSTIfr1XTKTXduy1g9Jtg6f76+/rbX28vZxoN9z4DpkPfI/CbWjn+m2rbIWUdll/aswz0+P7ev7Z7fv3NBIQKqDoHq4k/yfhNuRz2QZfleXpXdG9XGbEaSsXQEeRsKP2BPWqxitOEsBURmk0paIBr0CWB2cKYbKzOr3th2BRuo67+WQ3mto1gkPl5a/JiTLgzXnLPYUtMel5a/NwosgKusagAysAnhHg1UAQbtAaBvMAH15afQtUTPy3tH2BvQUoB0QVgFsj8AqgIFXQI8BRPyBLHRfgDv/3+z0W9CnAGLnCfg1oCvAExLLBIfh4KdAD4igoEc63BqgfYEeo0fbBTbxALTOE+ULHIELiGjgAiInCkDZ/iw2liCaNUiET4ayUVMg2xf1ws5Q+QJejWVB+gIVFq+IUMO9H1Cnw/J0GAlt7fZLUvrenvSZsyGVAH8ytNoB8mTIe2s0C6GbotmgqQBnCVZARFEjINu8jlIKiGosC+ULHH2BighlGdJe9DkonAK0k1dng/qytPaXs9MXQbSOsxe8yeLUC0R2ujdo5ezd86jwyt4XQW8B73sjbl3W0555T5AL6xSTGbN3PcJYnJNsKfODZ5xkjjJyd9DJ0qMAKpuWvLjoRmXi9WytkYqSnZiViYw2HfILpczPUuK9C6ZVh0Sn2I9S7j3M0vL52R+65ERfTzgwCwAAAABJRU5ErkJggg==) 5 fill/28px/0 stretch;filter:drop-shadow(6px 6px 0 #0007)}
+#nv h2{margin:0 40px 10px 0;font-size:30px;line-height:1.1;overflow-wrap:anywhere}#nv textarea{box-shadow:none;display:block;width:100%;height:min(420px,55dvh);border:0;padding:0;outline:0;resize:none;font-size:22px;line-height:30px;background:repeating-linear-gradient(#0000 0 28px,#7a5a2e55 28px 30px) local}
+#nv button{position:absolute;right:-10px;top:-10px;width:44px;height:44px;font-size:30px;color:#7a2d1c}#nv button:hover{color:#d11}
+.nt{display:block;margin-top:12px}.nt textarea{display:block;resize:vertical;min-height:92px;line-height:1.2;padding:8px 10px}
+.xyz{display:flex;gap:6px;grid-column:1/-1}.xyz span{background:#000;color:#fff;padding:5px 9px;font-size:22px;flex:1;white-space:nowrap}.xyz em{font-style:normal;margin-right:6px}
 .xyz span:nth-child(1) em{color:#ff6b6b}.xyz span:nth-child(2) em{color:#7dff5a}.xyz span:nth-child(3) em{color:#7db4ff}
-@container (max-width:860px){.row{padding:8px;gap:8px;grid-template-columns:48px minmax(0,1fr)}.row .slot{width:48px;height:48px}.row b{font-size:21px}.xyz{flex-wrap:wrap;gap:4px}.xyz span{font-size:19px;padding:4px 5px;flex:1 1 auto}.xyz em{margin-right:3px}}
+@container (max-width:860px){.row{padding:8px;gap:8px;grid-template-columns:48px minmax(0,1fr) auto}.row .slot{width:48px;height:48px}.row b{font-size:21px}.xyz{flex-wrap:wrap;gap:4px}.xyz span{font-size:19px;padding:4px 5px;flex:1 1 auto}.xyz em{margin-right:3px}}
 @container (max-width:560px){.co{grid-template-columns:repeat(2,minmax(0,1fr))}}@container (max-width:420px){.co{grid-template-columns:minmax(0,1fr)}}
 #menu{position:fixed;z-index:8;background:var(--gui);border:2px solid #000;box-shadow:inset 2px 2px #fff,inset -2px -2px #555,4px 4px #0006;padding:6px;display:grid;gap:4px;width:170px}#menu[hidden]{display:none}#menu .btn{width:100%}
 @media(max-width:860px){#panel{padding:10px}.scr{padding:8px}}
@@ -132,8 +138,10 @@ dialog h2{margin:0 0 12px;font-size:30px}
 <div class="wr"><button type="button" class="slot" id="ci" aria-label="Choose icon" title="Choose icon"></button><label>Name<input class="in" id="cn" maxlength="60" placeholder="Enter a name"></label></div>
 <p class="lb">Dimension</p><div class="dims" id="cdim"></div>
 <div class="f3"><label>X<input class="in" id="cx" placeholder="0"></label><label>Y<input class="in" id="cy" placeholder="64"></label><label>Z<input class="in" id="cz" placeholder="0"></label></div>
+<label class="nt">Note<textarea class="in" id="cm" rows="4" maxlength="20000" spellcheck="false"></textarea></label>
 <div class="fx"><button type="button" class="btn" id="ccancel">Cancel</button><button class="btn go" id="cok"></button></div></form></dialog>
-<div id="menu" role="menu" hidden><button class="btn" role="menuitem" data-m="copy">Copy</button><button class="btn" role="menuitem" data-m="edit">Edit</button><button class="btn no" role="menuitem" data-m="del">Delete</button></div>
+<dialog id="nv" aria-labelledby="nh"><div><h2 id="nh"></h2><textarea id="nx" maxlength="20000" spellcheck="false" aria-label="Note"></textarea><button id="nq" aria-label="Close">×</button></div></dialog>
+<div id="menu" role="menu" hidden><button class="btn" role="menuitem" data-m="edit">Edit</button><button class="btn no" role="menuitem" data-m="del">Delete</button></div>
 <div id="toast" role="status" hidden><span></span><button id="undo">Undo</button></div>
 
 <script>
@@ -2028,7 +2036,7 @@ const ICONS=[...MOBS,...ITEMS],NM=MOBS.length;
 const idx=new Map(ICONS.map((a,i)=>[a[0],i]));
 const ic=(id,s)=>{let i=idx.get(id)??idx.get('compass'),m=i<NM,c=m?10:42;if(!m)i-=NM;return `<span class="ic${m?' m':''}" aria-hidden="true" style="--x:${i%c};--y:${i/c|0}${s?`;--s:${s}px`:''}"></span>`};
 const DIM={o:['Overworld','grass_block'],n:['Nether','netherrack'],e:['The End','end_stone']};
-const blank=()=>({n:'',x:'',y:'',z:'',d:'o',i:'compass',id:null});
+const blank=()=>({n:'',x:'',y:'',z:'',d:'o',i:'compass',t:'',id:null});
 const top=a=>Math.min(1,...a.map(x=>x.o))-1;                 // order number that puts a new entry first
 /* a new world starts with the pages 'n' and 'c'; w.off lists which of the two were deleted */
 const DEF={n:{id:'n',k:'n',n:'Notes',i:'writable_book',o:0},c:{id:'c',k:'c',n:'Coordinates',i:'compass',o:1}};
@@ -2076,11 +2084,11 @@ function draw(){head();show();
  $('f').value=filt;list()}
 const noteH=(n,o)=>`<article class="note" data-o="${o}" data-id="${esc(n.id)}"><button class="grip" aria-label="Move note"></button><input data-k="t" id="nt${esc(n.id)}" value="${esc(n.t)}" placeholder="Title" maxlength="120" aria-label="Note title"><textarea data-k="b" id="nb${esc(n.id)}" placeholder="Write your note" maxlength="60000" aria-label="Note text" spellcheck="false">
 ${esc(n.b)}</textarea><button class="x" data-a="deln" aria-label="Delete note" title="Delete note">×</button></article>`;
-const rowH=c=>`<div class="row" tabindex="0" role="button" aria-haspopup="menu" data-id="${esc(c.id)}"><span class="slot">${ic(c.i)}</span><div><b>${esc(c.n)}</b><small>${ic(DIM[c.d][1])}${DIM[c.d][0]}</small></div><div class="xyz">${['x','y','z'].map(k=>`<span><em>${k.toUpperCase()}</em>${esc(c[k]===''?'?':c[k])}</span>`).join('')}</div></div>`;
+const rowH=c=>`<div class="row" tabindex="0" role="button" aria-haspopup="menu" data-id="${esc(c.id)}"><span class="slot">${ic(c.i)}</span><div><b>${esc(c.n)}</b><small>${ic(DIM[c.d][1])}${DIM[c.d][0]}</small></div>${c.t?`<button class="slot nb" data-a="cnote" aria-label="Open note">${ic('writable_book')}</button>`:''}<div class="xyz">${['x','y','z'].map(k=>`<span><em>${k.toUpperCase()}</em>${esc(c[k]===''?'?':c[k])}</span>`).join('')}</div></div>`;
 const block=(t,a,q)=>t.k==='n'?`<div class="notes${q?' finding':''}">${a.map(noteH).join('')}</div>`:`<div class="co">${a.map(rowH).join('')}</div>`;
 /* with a search, every page of the world is looked through: the open page first, the rest in tab order */
 function list(){if(!page()||!$('f'))return draw();const w=cur(),q=fold(filt).split(/\s+/).filter(Boolean),L=$('list'),T=page();
- const e=(i,t)=>`<div class="empty">${ic(i)}<br>${t}</div>`,hit=(t,x)=>{const s=fold(t.k==='n'?x.t+' '+x.b:[x.n,DIM[x.d][0],x.x,x.y,x.z].join(' '));return q.every(p=>s.includes(p))};
+ const e=(i,t)=>`<div class="empty">${ic(i)}<br>${t}</div>`,hit=(t,x)=>{const s=fold(t.k==='n'?x.t+' '+x.b:[x.n,DIM[x.d][0],x.x,x.y,x.z,x.t].join(' '));return q.every(p=>s.includes(p))};
  if(q.length){const R=[T,...w.tabs.filter(t=>t!==T)].map(t=>[t,inPage(w,t).filter(x=>hit(t,x))]).filter(x=>x[1].length);
   L.innerHTML=R.map(([t,a])=>`<button class="grp" data-go="${esc(t.id)}" title="Open this page">${ic(t.i)}<span>${esc(t.n)}</span><small>${many(a.length,'result')}</small></button>`+block(t,a,1)).join('')||e('spyglass','Nothing in this world matches your search.')}
  else{const a=inPage(w,T);L.innerHTML=a.length?block(T,a):T.k==='n'?e('writable_book','No notes on this page yet.'):e('compass','No coordinates on this page yet.')}
@@ -2173,7 +2181,8 @@ P.addEventListener('input',e=>{const t=e.target;if(t.id==='f'){filt=t.value;retu
  const k=t.dataset.k,n=t.closest('.note');if(n){const o=cur().notes.find(x=>x.id===n.dataset.id);if(o)o[k]=t.value;if(k==='b')grow(t);save()}
 });
 P.addEventListener('click',e=>{const G=e.target.closest('[data-go]');if(G)return goPage(G.dataset.go);const b=e.target.closest('[data-a]');if(!b)return;const w=cur(),id=b.closest('[data-id]')?.dataset.id;
- ({addp(){pageDlg(null)},
+ ({cnote(){const c=w.co.find(x=>x.id===id);if(!c)return;nid=id;$('nh').textContent=c.n;$('nx').value=c.t;$('nv').showModal();$('nx').focus();$('nx').setSelectionRange(0,0);$('nx').scrollTop=0},
+ addp(){pageDlg(null)},
  addn(){const n={id:uid(),t:'',b:'',o:top(w.notes),...(pid(page())?{p:pid(page())}:{})};w.notes.unshift(n);filt='';save();draw();$('nt'+n.id).focus()},
  deln(){const n=w.notes.find(x=>x.id===id);if(n)ask('Delete note?',n.t.trim()?`“${n.t.trim()}” will be deleted.`:'This untitled note will be deleted.',()=>{const z=snap(),w=cur();w.notes=w.notes.filter(x=>x.id!==id);save();draw();toast('Note deleted.',z)})},
  addc(){coord(null)}})[b.dataset.a]?.()});
@@ -2194,22 +2203,32 @@ P.addEventListener('keydown',e=>{const h=e.target.closest('.grip'),d={ArrowUp:-1
  const a=h.closest('.note'),b=document.querySelector(`.note[data-o="${+a.dataset.o+d}"]`);if(b){swap(a,b);h.focus()}});
 
 /* ---- coordinate dialog ---- */
-const F={n:'cn',x:'cx',y:'cy',z:'cz'};
+const F={n:'cn',x:'cx',y:'cy',z:'cz',t:'cm'},XYZ=['x','y','z'];
 const dims=()=>{$('ci').innerHTML=ic(dr.i);$('cdim').innerHTML=Object.entries(DIM).map(([k,[n,i]])=>`<button type="button" class="slot" data-d="${k}" aria-pressed="${dr.d===k}">${ic(i)}${n}</button>`).join('')};
-const fill=()=>{for(const k in F){$(F[k]).value=dr[k];$(F[k]).classList.remove('bad')}dims()};
+const fill=()=>{for(const k in F){$(F[k]).value=dr[k]??'';$(F[k]).classList.remove('bad')}dims()};
 function coord(c){dr=c?{...c}:blank();$('ct').textContent=c?'Edit coordinate':'Add coordinate';$('cok').textContent=c?'Save':'Add';fill();$('cd').showModal();$('cn').focus()}
 $('ccancel').onclick=()=>$('cd').close();
 $('ci').onclick=()=>pick(dr.i,i=>{dr.i=i;dims()});
 $('cdim').onclick=e=>{const b=e.target.closest('[data-d]');if(b){dr.d=b.dataset.d;dims()}};
 $('cf').oninput=e=>{for(const k in F)if(F[k]===e.target.id){dr[k]=e.target.value;e.target.classList.remove('bad')}};
-$('cx').onpaste=e=>{const t=e.clipboardData.getData('text'),m=(t.includes('@s')?t.split('@s')[1]:t).match(/-?\d+(\.\d+)?/g);
- if(!m||m.length<2)return;e.preventDefault();const f=m.slice(0,3).map(v=>String(Math.floor(+v)));
+/* F3 + C gives "/execute in minecraft:overworld run tp @s 12.50 64.00 -30.20 1.0 2.0". It is taken in whichever box it is pasted;
+   in X, Y and Z any two or three numbers will do. Decimal commas are read too. */
+$('cd').addEventListener('paste',e=>{const t=e.clipboardData.getData('text').replace(/\u2212/g,'-'),cmd=/@[sp]\b|\btp\b|\bexecute in\b|^\s*XYZ:/i.test(t);
+ if(!cmd&&!['cx','cy','cz'].includes(e.target.id))return;
+ let u=t.replace(/^[\s\S]*(@[sp]\b|\btp\b|XYZ:)/i,'');if(/\d,\d/.test(u)&&/\d[\s/]+-?\d/.test(u))u=u.replace(/(\d),(\d)/g,'$1.$2');
+ const m=u.match(/-?\d+(\.\d+)?/g);if(!m||m.length<2)return;e.preventDefault();const f=m.slice(0,3).map(v=>String(Math.floor(+v)));
  if(f.length===2)[dr.x,dr.z]=f;else[dr.x,dr.y,dr.z]=f;
- if(t.includes('the_nether'))dr.d='n';else if(t.includes('the_end'))dr.d='e';else if(t.includes('overworld'))dr.d='o';fill()};
+ if(t.includes('the_nether'))dr.d='n';else if(t.includes('the_end'))dr.d='e';else if(t.includes('overworld'))dr.d='o';fill()});
 $('cf').onsubmit=e=>{e.preventDefault();let bad;
- for(const k in F){dr[k]=String(dr[k]).trim();if(k!=='n')dr[k]=dr[k].replace(',','.');const ok=k==='n'?dr.n:k==='y'&&!dr.y||/^-?\d+(\.\d+)?$/.test(dr[k]);$(F[k]).classList.toggle('bad',!ok);if(!ok)bad??=k}
+ for(const k in F){dr[k]=String(dr[k]??'').trim();if(XYZ.includes(k))dr[k]=dr[k].replace(',','.');const ok=k==='t'||(k==='n'?dr.n:k==='y'&&!dr.y||/^-?\d+(\.\d+)?$/.test(dr[k]));$(F[k]).classList.toggle('bad',!ok);if(!ok)bad??=k}
  if(bad)return $(F[bad]).focus();
  const co=cur().co,i=co.findIndex(x=>x.id===dr.id);if(i<0)co.unshift({...dr,id:uid(),o:top(co),...(pid(page())?{p:pid(page())}:{})});else co[i]={...dr};filt='';save();$('cd').close();draw()};
+
+/* ---- a coordinate's note, on paper; saved as it is typed ---- */
+let nid=null;
+$('nx').oninput=()=>{const c=cur().co.find(x=>x.id===nid);if(c){c.t=$('nx').value;save()}};
+$('nq').onclick=()=>$('nv').close();$('nv').onclick=e=>{if(e.target===$('nv'))$('nv').close()};
+$('nv').onclose=()=>{const c=cur().co.find(x=>x.id===nid);if(c&&c.t!==c.t?.trim()){c.t=c.t.trim();save()}list()};
 
 /* ---- right-click menu ---- */
 let mid=null,lp;
@@ -2221,11 +2240,10 @@ P.addEventListener('touchstart',e=>{const w=e.target.closest('.row'),t=e.touches
 for(const n of['touchend','touchmove','touchcancel'])P.addEventListener(n,()=>clearTimeout(lp),{passive:true});
 addEventListener('pointerdown',e=>{if(!e.target.closest('#menu'))hide()});P.addEventListener('scroll',hide,true);addEventListener('resize',hide);
 addEventListener('keydown',e=>{if($('menu').hidden)return;if(e.key==='Escape'||e.key==='Tab'){const r=document.querySelector('.row.on');hide();r?.focus();e.preventDefault()}
- const d={ArrowDown:1,ArrowUp:-1}[e.key];if(d){e.preventDefault();const a=[...$('menu').children];a[(a.indexOf(document.activeElement)+d+3)%3].focus()}});
+ const d={ArrowDown:1,ArrowUp:-1}[e.key];if(d){e.preventDefault();const a=[...$('menu').children];a[(a.indexOf(document.activeElement)+d+a.length)%a.length].focus()}});
 $('menu').oncontextmenu=e=>e.preventDefault();
 $('menu').onclick=e=>{const a=e.target.dataset.m,w=cur(),c=w.co.find(x=>x.id===mid);if(!a)return;hide();if(!c)return;
  if(a==='edit')coord(c);
- else if(a==='copy'){const t=[c.x,c.y===''?'~':c.y,c.z].join(' ');navigator.clipboard?.writeText(t).then(()=>toast('Copied '+t),()=>toast("Couldn't copy: "+t))}
  else ask('Delete coordinate?',`“${c.n}” (${[c.x,c.y===''?'?':c.y,c.z].join(', ')}) will be deleted.`,()=>{const z=snap(),w=cur();w.co=w.co.filter(x=>x.id!==c.id);save();draw();toast('Coordinate deleted.',z)})};
 
 /* ---- world dialog ---- */
@@ -2267,7 +2285,7 @@ const isBlank=w=>w.f&&!w.notes.length&&!w.co.length;
 const str=v=>String(v??''),num=v=>+v||0;
 const canon=(id,d)=>JSON.stringify(id[0]==='w'?{n:str(d.n),i:str(d.i),o:num(d.o),lay:Array.isArray(d.lay)?d.lay.map(a=>[].concat(a).map(str)):[],...(d.off?.length?{off:['n','c'].filter(k=>d.off.includes(k))}:{})}
  :id[0]==='t'?{w:str(d.w),k:d.k==='c'?'c':'n',n:str(d.n),i:str(d.i),o:num(d.o),lay:Array.isArray(d.lay)?d.lay.map(a=>[].concat(a).map(str)):[]}
- :id[0]==='n'?{w:str(d.w),t:str(d.t),b:str(d.b),o:num(d.o),...(d.p?{p:str(d.p)}:{})}:{w:str(d.w),n:str(d.n),x:str(d.x),y:str(d.y),z:str(d.z),d:DIM[d.d]?d.d:'o',i:str(d.i),o:num(d.o),...(d.p?{p:str(d.p)}:{})});
+ :id[0]==='n'?{w:str(d.w),t:str(d.t),b:str(d.b),o:num(d.o),...(d.p?{p:str(d.p)}:{})}:{w:str(d.w),n:str(d.n),x:str(d.x),y:str(d.y),z:str(d.z),d:DIM[d.d]?d.d:'o',i:str(d.i),o:num(d.o),...(d.t?{t:str(d.t)}:{}),...(d.p?{p:str(d.p)}:{})});
 const flat=(ws=S.w)=>{const m=new Map();for(const w of ws){if(ws===S.w&&isBlank(w))continue;const put=(k,x)=>m.set(k+'-'+x.id,canon(k,{...x,w:w.id}));put('w',w);w.notes.forEach(n=>put('n',n));w.co.forEach(c=>put('c',c));
  for(const t of w.tabs){const d=DEF[t.id];if(d&&t.n===d.n&&t.i===d.i&&t.o===d.o)continue;put('t',{...t,id:d?w.id+'.'+t.id:t.id,lay:d?[]:t.lay})}}return m};
 function build(m){const ws=new Map();
